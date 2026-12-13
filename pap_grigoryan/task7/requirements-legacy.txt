@@ -1,0 +1,5 @@
+numpy==1.23.5
+scipy==1.10.1
+gensim==4.3.3
+nltk==3.9.1
+glove-python-binary==0.2.0
